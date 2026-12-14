@@ -1,0 +1,162 @@
+[
+  {
+    "query": "Sân vận động Quy Nhơn",
+    "display_name": "Sân vận động Quy Nhơn, Hẻm 165 Phan Bội Châu, Tổ dân phố 7, Phường Quy Nhơn, Quy Nhơn, Tỉnh Gia Lai, 55114, Việt Nam",
+    "lat": 13.7744235,
+    "lon": 109.2285764,
+    "class": "leisure",
+    "type": "stadium",
+    "osm_type": "way",
+    "osm_id": 140383281,
+    "boundingbox": [
+      "13.7735529",
+      "13.7752938",
+      "109.2279062",
+      "109.2292666"
+    ]
+  },
+  {
+    "query": "Cảng Quy Nhơn",
+    "display_name": "Cảng Quy Nhơn, Tổ dân phố 3, Phường Quy Nhơn, Quy Nhơn, Tỉnh Gia Lai, Việt Nam",
+    "lat": 13.7787437,
+    "lon": 109.2424598,
+    "class": "landuse",
+    "type": "industrial",
+    "osm_type": "way",
+    "osm_id": 243067516,
+    "boundingbox": [
+      "13.7747118",
+      "13.7827971",
+      "109.2359688",
+      "109.2492415"
+    ]
+  },
+  {
+    "query": "Bệnh viện Đa khoa tỉnh Bình Định",
+    "display_name": "Bệnh viện Đa khoa trung tâm tỉnh Gia Lai, Xuân Diệu, Tổ dân phố 14, Phường Quy Nhơn, Quy Nhơn, Tỉnh Gia Lai, 55106, Việt Nam",
+    "lat": 13.7674467,
+    "lon": 109.2258996,
+    "class": "amenity",
+    "type": "hospital",
+    "osm_type": "relation",
+    "osm_id": 15794335,
+    "boundingbox": [
+      "13.7657421",
+      "13.7689173",
+      "109.2231023",
+      "109.2274097"
+    ]
+  },
+  {
+    "query": "Khu công nghiệp Phú Tài",
+    "display_name": "Khu công nghiệp Phú Tài, Khu phố 8, Phường Quy Nhơn Bắc, Diêu Trì, Tỉnh Gia Lai, Việt Nam",
+    "lat": 13.7734434,
+    "lon": 109.1469506,
+    "class": "landuse",
+    "type": "industrial",
+    "osm_type": "way",
+    "osm_id": 642733923,
+    "boundingbox": [
+      "13.7599000",
+      "13.7865560",
+      "109.1395846",
+      "109.1513319"
+    ]
+  },
+  {
+    "query": "Đại học Quy Nhơn",
+    "display_name": "Đại lộ Khoa học, Khu phố 16, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+    "lat": 13.7176346,
+    "lon": 109.2133722,
+    "class": "highway",
+    "type": "unclassified",
+    "osm_type": "way",
+    "osm_id": 318351722,
+    "boundingbox": [
+      "13.7162298",
+      "13.7176557",
+      "109.2117536",
+      "109.2156893"
+    ]
+  },
+  {
+    "query": "Cầu Thị Nại",
+    "display_name": "Cầu Thị Nại, Phường Quy Nhơn Đông, Quy Nhơn, Tỉnh Gia Lai, 55114, Việt Nam",
+    "lat": 13.8140439,
+    "lon": 109.2411581,
+    "class": "highway",
+    "type": "primary",
+    "osm_type": "way",
+    "osm_id": 292021136,
+    "boundingbox": [
+      "13.8116535",
+      "13.8163752",
+      "109.2284225",
+      "109.2539048"
+    ]
+  },
+  {
+    "query": "Ghềnh Ráng",
+    "display_name": "Ghềnh Ráng Church, 21, Tây Sơn, Khu phố 9, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+    "lat": 13.7493806,
+    "lon": 109.2124821,
+    "class": "amenity",
+    "type": "place_of_worship",
+    "osm_type": "node",
+    "osm_id": 11381478773,
+    "boundingbox": [
+      "13.7493306",
+      "13.7494306",
+      "109.2124321",
+      "109.2125321"
+    ]
+  },
+  {
+    "query": "Bãi biển Quy Nhơn",
+    "display_name": "Quy Nhon Beach, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, Việt Nam",
+    "lat": 13.7586724,
+    "lon": 109.2208112,
+    "class": "natural",
+    "type": "beach",
+    "osm_type": "way",
+    "osm_id": 481823401,
+    "boundingbox": [
+      "13.7455275",
+      "13.7715403",
+      "109.2141845",
+      "109.2419091"
+    ]
+  },
+  {
+    "query": "Chợ Lớn Quy Nhơn",
+    "display_name": "Chợ Lớn, Nguyễn Thái Học, Khu phố 9, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+    "lat": 13.7555272,
+    "lon": 109.208788,
+    "class": "shop",
+    "type": "electronics",
+    "osm_type": "way",
+    "osm_id": 902180877,
+    "boundingbox": [
+      "13.7553827",
+      "13.7557223",
+      "109.2085933",
+      "109.2090244"
+    ]
+  },
+  {
+    "query": "Bến xe Quy Nhơn",
+    "display_name": "Bến xe khách Quy Nhơn, Quốc lộ 1D, Khu phố 14, Phường Quy Nhơn Nam, Quy Nhơn, Tỉnh Gia Lai, 55113, Việt Nam",
+    "lat": 13.7533396,
+    "lon": 109.2089074,
+    "class": "amenity",
+    "type": "bus_station",
+    "osm_type": "node",
+    "osm_id": 1534833900,
+    "boundingbox": [
+      "13.7532896",
+      "13.7533896",
+      "109.2088574",
+      "109.2089574"
+    ]
+  }
+]

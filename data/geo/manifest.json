@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-07T08:06:28.963Z",
+  "crs_storage": "EPSG:4326",
+  "crs_metric": "EPSG:32649 (WGS 84 / UTM zone 49N)",
+  "layers": {
+    "wards": {
+      "file": "wards.geojson",
+      "source": "OpenStreetMap administrative boundary relations 19372376..19372380",
+      "license": "ODbL-1.0",
+      "version": "OSM snapshot retrieved 2026-12-07",
+      "accuracy": "Planning-grade polygon geometry; boundaries may be simplified/generalized.",
+      "limitations": "Not an official survey or legal boundary certificate. Verify with the competent authority before operational use."
+    },
+    "roads": {
+      "file": "roads.geojson",
+      "source": "OpenStreetMap (Overpass API)",
+      "license": "ODbL-1.0",
+      "accuracy": "OSM positional accuracy varies; used for visualization and ground-risk context only."
+    },
+    "water": {
+      "file": "water.geojson",
+      "source": "OpenStreetMap natural=water",
+      "license": "ODbL-1.0",
+      "accuracy": "Planning-grade."
+    },
+    "coastline": {
+      "file": "coastline.geojson",
+      "source": "OpenStreetMap natural=coastline",
+      "license": "ODbL-1.0",
+      "accuracy": "Planning-grade."
+    },
+    "buildings": {
+      "file": "buildings.geojson",
+      "source": "OpenStreetMap building footprints (central Quy Nhon bbox)",
+      "license": "ODbL-1.0",
+      "accuracy": "Footprints real; 3D massing approximated from bounding boxes.",
+      "limitations": "Sparse coverage. Not an obstacle database."
+    },
+    "terrain": {
+      "file": "terrain.json",
+      "source": "Open-Elevation API, 20x20 grid over 13.62-13.92N, 109.10-109.33E",
+      "license": "Open data",
+      "accuracy": "Low-resolution DEM; vertical error can be tens of metres. Not for obstacle clearance."
+    }
+  },
+  "airspace": {
+    "status": "UNKNOWN / UNVERIFIED",
+    "note": "No official Vietnamese UAS airspace/geofence dataset was available. Nothing in this application is legally cleared for flight. All simulated corridors are simulation-only."
+  }
+}

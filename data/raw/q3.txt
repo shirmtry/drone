@@ -1,0 +1,1 @@
+[out:json][timeout:180];way["natural"="water"](13.60,109.05,13.95,109.35);out geom;

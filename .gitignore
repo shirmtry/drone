@@ -1,0 +1,22 @@
+node_modules/
+web/dist/
+dist/
+*.log
+.env
+.env.*
+data/simulation.db
+data/simulation.db-*
+
+# Local source backup, test queries and failed Overpass downloads
+data/raw/buildings.original.json
+data/raw/p_*.json
+data/raw/test_*.json
+data/raw/qtest.txt
+data/raw/roads.json
+data/raw/wards_all.json
+data/raw/wards_missing.json
+data/raw/waterways.json
+
+.vite/
+.DS_Store
+Thumbs.db

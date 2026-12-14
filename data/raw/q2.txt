@@ -1,0 +1,1 @@
+[out:json][timeout:180];way["highway"~"^(residential)$"](13.74,109.19,13.82,109.27);out geom;

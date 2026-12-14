@@ -1,0 +1,606 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "119006",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "relation",
+  "id": 19372376,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1416109279,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511945,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511941,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511938,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035706,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109288,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109278,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590347522,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590347521,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590347537,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590351210,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109489,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1417561041,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 480157476,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 13305942207,
+      "role": "label"
+    }
+  ],
+  "tags": {
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Phường Quy Nhơn Tây",
+    "type": "boundary",
+    "wikidata": "Q136375396",
+    "wikipedia": "vi:Quy Nhơn Tây"
+  }
+},
+{
+  "type": "relation",
+  "id": 19372377,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1455870824,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036062,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036061,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036063,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036064,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036065,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1339036060,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109279,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511945,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511941,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511938,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511923,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109289,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511914,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511912,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548032614,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548032617,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109292,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1251956669,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511921,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511917,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1455870823,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511943,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1455870820,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1251956687,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 480161503,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 118908005,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 139958265,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 118908857,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 13305942205,
+      "role": "label"
+    },
+    {
+      "type": "relation",
+      "ref": 21210178,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210179,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210180,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210181,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210182,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210183,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210184,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210185,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210186,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210187,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210188,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210189,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210190,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210191,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210192,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21210193,
+      "role": "subarea"
+    }
+  ],
+  "tags": {
+    "UArea": "36.36",
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Phường Quy Nhơn Nam",
+    "population": "73296",
+    "type": "boundary",
+    "wikidata": "Q136375007",
+    "wikipedia": "vi:Quy Nhơn Nam"
+  }
+},
+{
+  "type": "relation",
+  "id": 19372379,
+  "members": [
+    {
+      "type": "way",
+      "ref": 1416109291,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109289,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548511923,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035706,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109288,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035698,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590173916,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109287,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035699,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035696,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590335807,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109286,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035692,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1590335810,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1416109285,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "way",
+      "ref": 1548035691,
+      "role": "outer",
+      "geometry": [
+      ]
+    },
+    {
+      "type": "node",
+      "ref": 13305942208,
+      "role": "label"
+    },
+    {
+      "type": "relation",
+      "ref": 21201808,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201809,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201810,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201811,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201812,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201813,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201814,
+      "role": "subarea"
+    },
+    {
+      "type": "relation",
+      "ref": 21201815,
+      "role": "subarea"
+    }
+  ],
+  "tags": {
+    "UArea": "23.7",
+    "admin_level": "6",
+    "boundary": "administrative",
+    "name": "Phường Quy Nhơn Bắc",
+    "population": "45746",
+    "type": "boundary",
+    "wikidata": "Q136367778",
+    "wikipedia:vi": "Quy Nhơn Bắc"
+  }
+}
+
+  ]
+}
